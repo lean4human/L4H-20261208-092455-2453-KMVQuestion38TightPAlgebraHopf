@@ -24,6 +24,30 @@
           "value": "这道题考察忠实紧泛表示能否通过表示 Hopf 代数的底层代数恢复标量扩张后的全自同构函子。"
         }
       },
+      "review": {
+        "boundary_cases": "A merely noninjective representation does not satisfy the premise. The first interrogative permits any coefficient choice for the tight algebra. The second interrogative is a separately numbered Lean4Human target.",
+        "correspondence": {
+          "conclusion": "There exist a commutative Hopf algebra representing the full automorphism functor and an ordered coefficient choice for which the tight universal representation is injective and its underlying scalar algebra is isomorphic to that Hopf algebra.",
+          "correspondence": "The frozen manuscript, bilingual publication text and Lean specify the same conditional existence interpretation. The quantified ordinary and tight coefficient tuples are independent. The comparison map is a bijective linear multiplicative map, so it carries the transported unit to the Hopf unit.",
+          "definitions": "Survey §1.1, p. 3, gives the natural basis, A²=A, the finite-dimensional convention and the notation for the affine automorphism group scheme. Reference [8], arXiv:2407.15769v2, §§2 and 4 and Definitions 3.1–3.2 with the intervening paragraph, specifies the scalar extension functor, the ordered representation law and the tight universal property.",
+          "hypotheses": "For each field and finite-dimensional perfect evolution algebra, assume an injective representation in an associative commutative algebra with involution for some ordered four-tuple.",
+          "reviewer": "site-review-zVFCfOtCwPCp4E7yJ5QmijFVClVmFZBWNqxkVZN9tvo",
+          "scope": "First interrogative under the stated affirmative existence reading. The survey's following interrogative concerns triviality of the base-field automorphism group and absence of faithful ordinary representations. Lean puts the field, source and both classes of test algebras in Type 0.",
+          "source_statement": "Ivan Kaygorodov, Cándido Martín González and Antonio Viruel, Evolution algebras: a survey of results and a list of open problems, arXiv:2610.22248v1, §2.2.5, Question 38, first interrogative, p. 25. “For perfect evolution algebras of arbitrary dimension, is a faithful tight p-algebra isomorphic to the Hopf algebra representing Aut(A)?” In this interrogative the source typesets Aut in bold."
+        },
+        "dependencies": "The frozen target imports only Mathlib. The independently compiled disproof imports the frozen target and the fixed TrureTuring declaration.",
+        "domains": "Fields of arbitrary characteristic and natural bases of every finite size. The representation category consists of associative commutative scalar algebras with a linear multiplicative involution and possibly without a unit. Scalar extensions use all commutative unital scalar algebras in Type 0.",
+        "evidence": {
+          "audit_sha256": "e722d923d094d3b09c9b7a297bf676e6aca7bd71450055b9dee5c58701058742",
+          "owner_pull_request": 1,
+          "proposal_sha256": "20634876cb3cccbb1f1335aed46ec24ec0f569dcce0c6895d47377e01f33657c"
+        },
+        "nonvacuity": "Over the two-element field the five-dimensional coordinate algebra is perfect and has a faithful representation via its identity map. For every coefficient choice the tight property gives at most 106 characters, while the representing Hopf algebra has at least 120 base-field points.",
+        "preparer": "site-publication-3e0196357bef2c35863604f3d61a9eecfe444491",
+        "reviewer": "site-review-zVFCfOtCwPCp4E7yJ5QmijFVClVmFZBWNqxkVZN9tvo",
+        "source_sha256": "ea35473adecec2ae018f5f0df63c7d8f58cd7e607827482b53cdca83605aab81",
+        "target_digest": "d8f8f9367ac7cef521288df51cbd3c5cfb8c644800629d008153436304bfe11a"
+      },
       "source": {
         "authors": [
           "Ivan Kaygorodov",
@@ -36,7 +60,7 @@
         "revision": "3e0196357bef2c35863604f3d61a9eecfe444491",
         "sha256": "ea35473adecec2ae018f5f0df63c7d8f58cd7e607827482b53cdca83605aab81"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "d8f8f9367ac7cef521288df51cbd3c5cfb8c644800629d008153436304bfe11a"
     }
   }
