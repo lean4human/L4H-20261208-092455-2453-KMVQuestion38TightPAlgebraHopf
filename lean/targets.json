@@ -9,5 +9,35 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-092455-2453-KMVQuestion38TightPAlgebraHopf",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $K$ be a field and $A$ a finite-dimensional evolution $K$-algebra. Thus $A$ has a bilinear multiplication and a natural basis $(e_i)$ with $e_i e_j=0$ for $i\\ne j$. Assume $A$ is perfect, meaning $A^2=\\operatorname{span}_K\\{ab\\mid a,b\\in A\\}=A$.\n\nOn an associative commutative $K$-algebra $B$ with a $K$-linear multiplicative involution $x\\mapsto x^*$, an ordered quadruple $p=(\\lambda_0,\\lambda_1,\\lambda_2,\\lambda_3)\\in K^4$ defines the product\n\n$$\np_B(x,y)=\\lambda_0 xy+\\lambda_1 xy^*+\\lambda_2 x^*y+\\lambda_3 x^*y^*.\n$$\n\nA representation for $p$ is a $K$-linear map $\\rho\\colon A\\to B$ satisfying $\\rho(ab)=p_B(\\rho(a),\\rho(b))$ for all $a,b\\in A$. It is faithful if $\\rho$ is injective. A tight universal $p$-algebra $T_p$ carries an involution and a representation $\\rho_p\\colon A\\to T_p$. Each representation for the same $p$ factors through $\\rho_p$ by a unique $K$-linear multiplicative map commuting with the involutions. The tight algebra is faithful if $\\rho_p$ is injective.\n\nWrite $\\mathbf{Aut}(A)$ for the group functor with $\\mathbf{Aut}(A)(R)=\\operatorname{Aut}_{R\\text{-alg}}(R\\otimes_K A)$ for each commutative unital $K$-algebra $R$. A commutative Hopf $K$-algebra $H$ represents this functor when its unital algebra maps $\\operatorname{Hom}_{K\\text{-alg}}(H,R)$ identify naturally with these full automorphism groups, with convolution corresponding to composition.\n\nIf $A$ admits a faithful representation for some $p$, must there exist a choice of coefficients $q\\in K^4$ for which $T_q$ is faithful and there is a bijective $K$-linear multiplicative map from $T_q$ to a representing Hopf algebra $H$?",
+          "title": "Kaygorodov–Martín González–Viruel Question 38 (first part) on faithful tight p-algebras and automorphism Hopf algebras",
+          "value": "The question asks when tight universal representations can recover the full automorphism functor after scalar extension, using the underlying algebra of its representing Hopf algebra."
+        },
+        "zh": {
+          "statement": "设 $K$ 为域，$A$ 为有限维演化 $K$-代数。也就是说，$A$ 有双线性乘法和一组自然基 $(e_i)$，在 $i\\ne j$ 时满足 $e_i e_j=0$。设 $A$ 完美，即 $A^2=\\operatorname{span}_K\\{ab\\mid a,b\\in A\\}=A$。\n\n在带有 $K$-线性乘法对合 $x\\mapsto x^*$ 的交换结合 $K$-代数 $B$ 上，有序四元组 $p=(\\lambda_0,\\lambda_1,\\lambda_2,\\lambda_3)\\in K^4$ 定义乘积\n\n$$\np_B(x,y)=\\lambda_0 xy+\\lambda_1 xy^*+\\lambda_2 x^*y+\\lambda_3 x^*y^*.\n$$\n\n$p$ 的一个表示是 $K$-线性映射 $\\rho\\colon A\\to B$，对所有 $a,b\\in A$ 满足 $\\rho(ab)=p_B(\\rho(a),\\rho(b))$。当 $\\rho$ 单射时，称该表示忠实。紧泛 $p$-代数 $T_p$ 带有对合及表示 $\\rho_p\\colon A\\to T_p$。同一 $p$ 的任意表示都经由 $\\rho_p$ 分解，且分解映射是唯一的与对合交换的 $K$-线性乘法映射。当 $\\rho_p$ 单射时，称该紧代数忠实。\n\n记 $\\mathbf{Aut}(A)$ 为群值函子，其在每个交换含幺 $K$-代数 $R$ 上的取值为 $\\mathbf{Aut}(A)(R)=\\operatorname{Aut}_{R\\text{-alg}}(R\\otimes_K A)$。若交换 Hopf $K$-代数 $H$ 的含幺代数映射 $\\operatorname{Hom}_{K\\text{-alg}}(H,R)$ 与这些全自同构群自然同构，且卷积对应复合，则称该 Hopf 代数表示此函子。\n\n若 $A$ 对某个 $p$ 有忠实表示，是否必存在一组系数 $q\\in K^4$，使 $T_q$ 忠实，且有双射的 $K$-线性乘法映射从 $T_q$ 到表示该函子的 Hopf 代数 $H$？",
+          "title": "Kaygorodov、Martín González 与 Viruel 关于忠实紧 p-代数与自同构 Hopf 代数的问题 38 第一问",
+          "value": "这道题考察忠实紧泛表示能否通过表示 Hopf 代数的底层代数恢复标量扩张后的全自同构函子。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Ivan Kaygorodov",
+          "Cándido Martín González",
+          "Antonio Viruel"
+        ],
+        "locator": "§2.2.5, Question 38 (Hopf algebras and representations), first sentence, p. 25. See §1.1, p. 3, for the definitions and finite-dimensional convention.",
+        "path": "README.md",
+        "prior_credit": "The survey records prior results in dimension two in [8]. Cabrera Casado et al. give the automorphism group functor in §2, the tight universal property and criterion for faithfulness in Definition 3.2 and its preceding paragraph, examples of the identification in dimension two in Proposition 3.8 and Theorems 3.9 and 3.14, and the four-coefficient representation in §4. Proposition 4.5 assumes the identification. At the pinned TrureTuring revision, TightPAlgebraHopfRefutation.result refutes the finite-dimensional, Type 0 existential reading conditional on an ordinary faithful representation. The coordinate algebra F₂⁵ admits such a representation. For every coefficient quadruple its tight algebra cannot be isomorphic to a representing Hopf algebra, by the bound 106 on tight characters against at least 120 automorphism points.",
+        "revision": "3e0196357bef2c35863604f3d61a9eecfe444491",
+        "sha256": "ea35473adecec2ae018f5f0df63c7d8f58cd7e607827482b53cdca83605aab81"
+      },
+      "state": "preparing",
+      "target_digest": "d8f8f9367ac7cef521288df51cbd3c5cfb8c644800629d008153436304bfe11a"
+    }
+  }
 }
