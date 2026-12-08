@@ -1,0 +1,101 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Assume $A$ is perfect, meaning $A^2=\\operatorname{span}_K\\{ab\\mid a,b\\in A\\}=A$.",
+      "id": "finite-perfect-evolution-algebra",
+      "lean_fragment": "KMVQ38TightHopf.IsPerfect K A",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "A representation for $p$ is a $K$-linear map $\\rho\\colon A\\to B$ satisfying $\\rho(ab)=p_B(\\rho(a),\\rho(b))$ for all $a,b\\in A$.",
+      "id": "ordered-faithful-representation",
+      "lean_fragment": "KMVQ38TightHopf.AdmitsFaithfulRepresentation K A",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The tight algebra is faithful if $\\rho_p$ is injective.",
+      "id": "faithful-tight-universal-algebra",
+      "lean_fragment": "KMVQ38TightHopf.IsTight p s ρ ∧ Function.Injective ρ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "with convolution corresponding to composition.",
+      "id": "full-automorphism-functor",
+      "lean_fragment": "KMVQ38TightHopf.RepresentsAut K A H",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a bijective $K$-linear multiplicative map from $T_q$ to a representing Hopf algebra $H$?",
+      "id": "underlying-scalar-algebra-isomorphism",
+      "lean_fragment": "∃ f : T →ₙₐ[K] H, Function.Bijective f",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-3e0196357bef2c35863604f3d61a9eecfe444491",
+  "reading": {
+    "en": {
+      "contribution": "The target fixes the affirmative conditional existence statement for every finite dimension, every field and the full automorphism functor after scalar extension. The fixed counterexample compares the number of characters of any candidate tight algebra with the number of points of the representing Hopf algebra.",
+      "credit": "Ivan Kaygorodov, Cándido Martín González and Antonio Viruel pose Question 38 in arXiv:2610.22248v1 and cite the two-dimensional results of Yolanda Cabrera Casado, Maria Inez Cardoso Gonçalves, Daniel Gonçalves, Dolores Martín Barquero, Cándido Martín González and Iván Ruiz Campos. The latter work gives the definitions and the specific two-dimensional identifications. TrureTuring supplies the formal five-dimensional refutation at 319003fd4fb142c40fd66dcc33ac1295944461b1.",
+      "motivation": "A faithful representation recovers an algebra's multiplication through a four-term law. Question 38 asks whether a tight universal representation can also recover its automorphism group scheme.",
+      "statement": "Let $K$ be a field and $A$ a finite-dimensional evolution $K$-algebra. Thus $A$ has a bilinear multiplication and a natural basis $(e_i)$ with $e_i e_j=0$ for $i\\ne j$. Assume $A$ is perfect, meaning $A^2=\\operatorname{span}_K\\{ab\\mid a,b\\in A\\}=A$.\n\nOn an associative commutative $K$-algebra $B$ with a $K$-linear multiplicative involution $x\\mapsto x^*$, an ordered quadruple $p=(\\lambda_0,\\lambda_1,\\lambda_2,\\lambda_3)\\in K^4$ defines the product\n\n$$\np_B(x,y)=\\lambda_0 xy+\\lambda_1 xy^*+\\lambda_2 x^*y+\\lambda_3 x^*y^*.\n$$\n\nA representation for $p$ is a $K$-linear map $\\rho\\colon A\\to B$ satisfying $\\rho(ab)=p_B(\\rho(a),\\rho(b))$ for all $a,b\\in A$. It is faithful if $\\rho$ is injective. A tight universal $p$-algebra $T_p$ carries an involution and a representation $\\rho_p\\colon A\\to T_p$. Each representation for the same $p$ factors through $\\rho_p$ by a unique $K$-linear multiplicative map commuting with the involutions. The tight algebra is faithful if $\\rho_p$ is injective.\n\nWrite $\\mathbf{Aut}(A)$ for the group functor with $\\mathbf{Aut}(A)(R)=\\operatorname{Aut}_{R\\text{-alg}}(R\\otimes_K A)$ for each commutative unital $K$-algebra $R$. A commutative Hopf $K$-algebra $H$ represents this functor when its unital algebra maps $\\operatorname{Hom}_{K\\text{-alg}}(H,R)$ identify naturally with these full automorphism groups, with convolution corresponding to composition.\n\nIf $A$ admits a faithful representation for some $p$, must there exist a choice of coefficients $q\\in K^4$ for which $T_q$ is faithful and there is a bijective $K$-linear multiplicative map from $T_q$ to a representing Hopf algebra $H$?",
+      "title": "Kaygorodov–Martín González–Viruel Question 38 (first part) on faithful tight p-algebras and automorphism Hopf algebras"
+    },
+    "zh": {
+      "contribution": "命题将该问固定为对任意域与有限维数的条件存在性断言，要求表示标量扩张后的全自同构函子。固定版本的反例比较任意系数下紧代数的基域值代数映射数和表示 Hopf 代数的基域点数。",
+      "credit": "Ivan Kaygorodov、Cándido Martín González 与 Antonio Viruel 在 arXiv:2610.22248v1 提出第 38 问，并引用 Yolanda Cabrera Casado、Maria Inez Cardoso Gonçalves、Daniel Gonçalves、Dolores Martín Barquero、Cándido Martín González 与 Iván Ruiz Campos 的二维结果。该文给出相关定义与具体二维同构。TrureTuring 在固定提交 319003fd4fb142c40fd66dcc33ac1295944461b1 给出五维形式化否证。",
+      "motivation": "忠实表示通过四项表示律保留代数乘法。第 38 问首句询问紧泛表示能否同时恢复自同构群概形。",
+      "statement": "设 $K$ 为域，$A$ 为有限维演化 $K$-代数。也就是说，$A$ 有双线性乘法和一组自然基 $(e_i)$，在 $i\\ne j$ 时满足 $e_i e_j=0$。设 $A$ 完美，即 $A^2=\\operatorname{span}_K\\{ab\\mid a,b\\in A\\}=A$。\n\n在带有 $K$-线性乘法对合 $x\\mapsto x^*$ 的交换结合 $K$-代数 $B$ 上，有序四元组 $p=(\\lambda_0,\\lambda_1,\\lambda_2,\\lambda_3)\\in K^4$ 定义乘积\n\n$$\np_B(x,y)=\\lambda_0 xy+\\lambda_1 xy^*+\\lambda_2 x^*y+\\lambda_3 x^*y^*.\n$$\n\n$p$ 的一个表示是 $K$-线性映射 $\\rho\\colon A\\to B$，对所有 $a,b\\in A$ 满足 $\\rho(ab)=p_B(\\rho(a),\\rho(b))$。当 $\\rho$ 单射时，称该表示忠实。紧泛 $p$-代数 $T_p$ 带有对合及表示 $\\rho_p\\colon A\\to T_p$。同一 $p$ 的任意表示都经由 $\\rho_p$ 分解，且分解映射是唯一的与对合交换的 $K$-线性乘法映射。当 $\\rho_p$ 单射时，称该紧代数忠实。\n\n记 $\\mathbf{Aut}(A)$ 为群值函子，其在每个交换含幺 $K$-代数 $R$ 上的取值为 $\\mathbf{Aut}(A)(R)=\\operatorname{Aut}_{R\\text{-alg}}(R\\otimes_K A)$。若交换 Hopf $K$-代数 $H$ 的含幺代数映射 $\\operatorname{Hom}_{K\\text{-alg}}(H,R)$ 与这些全自同构群自然同构，且卷积对应复合，则称该 Hopf 代数表示此函子。\n\n若 $A$ 对某个 $p$ 有忠实表示，是否必存在一组系数 $q\\in K^4$，使 $T_q$ 忠实，且有双射的 $K$-线性乘法映射从 $T_q$ 到表示该函子的 Hopf 代数 $H$？",
+      "title": "Kaygorodov、Martín González 与 Viruel 关于忠实紧 p-代数与自同构 Hopf 代数的问题 38 第一问"
+    }
+  },
+  "repository": "lean4human/L4H-20261208-092455-2453-KMVQuestion38TightPAlgebraHopf",
+  "review_scope": {
+    "boundary_cases": "A merely noninjective representation does not satisfy the premise. The first interrogative permits any coefficient choice for the tight algebra. The second interrogative is a separately numbered Lean4Human target.",
+    "correspondence": {
+      "conclusion": "There exist a commutative Hopf algebra representing the full automorphism functor and an ordered coefficient choice for which the tight universal representation is injective and its underlying scalar algebra is isomorphic to that Hopf algebra.",
+      "correspondence": "The frozen manuscript, bilingual publication text and Lean specify the same conditional existence interpretation. The quantified ordinary and tight coefficient tuples are independent. The comparison map is a bijective linear multiplicative map, so it carries the transported unit to the Hopf unit.",
+      "definitions": "Survey §1.1, p. 3, gives the natural basis, A²=A, the finite-dimensional convention and the notation for the affine automorphism group scheme. Reference [8], arXiv:2407.15769v2, §§2 and 4 and Definitions 3.1–3.2 with the intervening paragraph, specifies the scalar extension functor, the ordered representation law and the tight universal property.",
+      "hypotheses": "For each field and finite-dimensional perfect evolution algebra, assume an injective representation in an associative commutative algebra with involution for some ordered four-tuple.",
+      "reviewer": "site-review-zVFCfOtCwPCp4E7yJ5QmijFVClVmFZBWNqxkVZN9tvo",
+      "scope": "First interrogative under the stated affirmative existence reading. The survey's following interrogative concerns triviality of the base-field automorphism group and absence of faithful ordinary representations. Lean puts the field, source and both classes of test algebras in Type 0.",
+      "source_statement": "Ivan Kaygorodov, Cándido Martín González and Antonio Viruel, Evolution algebras: a survey of results and a list of open problems, arXiv:2610.22248v1, §2.2.5, Question 38, first interrogative, p. 25. “For perfect evolution algebras of arbitrary dimension, is a faithful tight p-algebra isomorphic to the Hopf algebra representing Aut(A)?” In this interrogative the source typesets Aut in bold."
+    },
+    "dependencies": "The frozen target imports only Mathlib. The independently compiled disproof imports the frozen target and the fixed TrureTuring declaration.",
+    "domains": "Fields of arbitrary characteristic and natural bases of every finite size. The representation category consists of associative commutative scalar algebras with a linear multiplicative involution and possibly without a unit. Scalar extensions use all commutative unital scalar algebras in Type 0.",
+    "nonvacuity": "Over the two-element field the five-dimensional coordinate algebra is perfect and has a faithful representation via its identity map. For every coefficient choice the tight property gives at most 106 characters, while the representing Hopf algebra has at least 120 base-field points.",
+    "preparer": "site-publication-3e0196357bef2c35863604f3d61a9eecfe444491",
+    "reviewer": "site-review-zVFCfOtCwPCp4E7yJ5QmijFVClVmFZBWNqxkVZN9tvo",
+    "source_sha256": "ea35473adecec2ae018f5f0df63c7d8f58cd7e607827482b53cdca83605aab81",
+    "target_digest": "d8f8f9367ac7cef521288df51cbd3c5cfb8c644800629d008153436304bfe11a"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Ivan Kaygorodov",
+      "Cándido Martín González",
+      "Antonio Viruel"
+    ],
+    "locator": "§2.2.5, Question 38 (Hopf algebras and representations), first sentence, p. 25. See §1.1, p. 3, for the definitions and finite-dimensional convention.",
+    "path": "README.md",
+    "prior_credit": "The survey records prior results in dimension two in [8]. Cabrera Casado et al. give the automorphism group functor in §2, the tight universal property and criterion for faithfulness in Definition 3.2 and its preceding paragraph, examples of the identification in dimension two in Proposition 3.8 and Theorems 3.9 and 3.14, and the four-coefficient representation in §4. Proposition 4.5 assumes the identification. At the pinned TrureTuring revision, TightPAlgebraHopfRefutation.result refutes the finite-dimensional, Type 0 existential reading conditional on an ordinary faithful representation. The coordinate algebra F₂⁵ admits such a representation. For every coefficient quadruple its tight algebra cannot be isomorphic to a representing Hopf algebra, by the bound 106 on tight characters against at least 120 automorphism points.",
+    "revision": "3e0196357bef2c35863604f3d61a9eecfe444491",
+    "sha256": "ea35473adecec2ae018f5f0df63c7d8f58cd7e607827482b53cdca83605aab81"
+  },
+  "source_digest": "ea35473adecec2ae018f5f0df63c7d8f58cd7e607827482b53cdca83605aab81",
+  "sources": {
+    "README.md": {
+      "sha256": "ea35473adecec2ae018f5f0df63c7d8f58cd7e607827482b53cdca83605aab81"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.RingTheory.HopfAlgebra.Convolution\n\nopen scoped TensorProduct\n\nuniverse u\n\n/-- A linear, multiplicative involution on a possibly nonunital scalar algebra. -/\nstructure KMVQ38TightHopf.Involution (K : Type) (B : Type u) [Field K]\n    [NonUnitalCommRing B] [Module K B] where\n  hom : B →ₙₐ[K] B\n  involutive : Function.Involutive hom\n\n/-- The product with four ordered coefficients from the cited representation law. -/\ndef KMVQ38TightHopf.pProduct {K : Type} {B : Type u} [Field K]\n    [NonUnitalCommRing B] [Module K B]\n    (p : Fin 4 → K) (s : KMVQ38TightHopf.Involution K B) (x y : B) : B :=\n  p 0 • (x * y) + p 1 • (x * s.hom y) +\n    p 2 • (s.hom x * y) + p 3 • (s.hom x * s.hom y)\n\n/-- The representing map takes source multiplication to the chosen product. -/\ndef KMVQ38TightHopf.RepresentsProduct {K A : Type} {B : Type u} [Field K]\n    [NonUnitalNonAssocRing A] [Module K A] [NonUnitalCommRing B] [Module K B]\n    (p : Fin 4 → K) (s : KMVQ38TightHopf.Involution K B) (ρ : A →ₗ[K] B) : Prop :=\n  ∀ a b, ρ (a * b) = KMVQ38TightHopf.pProduct p s (ρ a) (ρ b)\n\n/-- The tight universal map is initial among representations for the same coefficients. -/\ndef KMVQ38TightHopf.IsTight {K A B : Type} [Field K]\n    [NonUnitalNonAssocRing A] [Module K A]\n    [NonUnitalCommRing B] [Module K B] [IsScalarTower K B B] [SMulCommClass K B B]\n    (p : Fin 4 → K) (s : KMVQ38TightHopf.Involution K B) (ρ : A →ₗ[K] B) : Prop :=\n  KMVQ38TightHopf.RepresentsProduct p s ρ ∧\n    ∀ (C : Type) [NonUnitalCommRing C] [Module K C]\n      [IsScalarTower K C C] [SMulCommClass K C C]\n      (t : KMVQ38TightHopf.Involution K C) (σ : A →ₗ[K] C),\n      KMVQ38TightHopf.RepresentsProduct p t σ → ∃! f : B →ₙₐ[K] C,\n        (∀ x, f (s.hom x) = t.hom (f x)) ∧ ∀ a, f (ρ a) = σ a\n\n/-- Some choice of coefficients gives an injective associative commutative representation. -/\ndef KMVQ38TightHopf.AdmitsFaithfulRepresentation (K A : Type) [Field K]\n    [NonUnitalNonAssocRing A] [Module K A] : Prop :=\n  ∃ (p : Fin 4 → K) (B : Type) (_ : NonUnitalCommRing B) (_ : Module K B)\n    (_ : IsScalarTower K B B) (_ : SMulCommClass K B B)\n    (s : KMVQ38TightHopf.Involution K B) (ρ : A →ₗ[K] B),\n    KMVQ38TightHopf.RepresentsProduct p s ρ ∧ Function.Injective ρ\n\n/-- Natural group isomorphisms between the Hopf points and all automorphisms after base change. -/\nstructure KMVQ38TightHopf.RepresentsAut (K A H : Type) [Field K] [NonUnitalNonAssocRing A]\n    [Module K A] [IsScalarTower K A A] [SMulCommClass K A A] [CommRing H] [HopfAlgebra K H] where\n  points : ∀ (R : Type) [CommRing R] [Algebra K R],\n    (H →ₐ[K] R) ≃ {g : R ⊗[K] A →ₙₐ[R] R ⊗[K] A // Function.Bijective g}\n  map_mul : ∀ (R : Type) [CommRing R] [Algebra K R] (χ ψ : H →ₐ[K] R)\n    (x : R ⊗[K] A),\n    (points R ((WithConv.toConv χ * WithConv.toConv ψ).ofConv)).val x =\n      (points R χ).val ((points R ψ).val x)\n  natural : ∀ {R S : Type} [CommRing R] [CommRing S] [Algebra K R] [Algebra K S]\n    (f : R →ₐ[K] S) (χ : H →ₐ[K] R) (x : R ⊗[K] A),\n    let baseChange := TensorProduct.map f.toLinearMap (LinearMap.id : A →ₗ[K] A)\n    (points S (f.comp χ)).val (baseChange x) = baseChange ((points R χ).val x)\n\n/-- Perfection means that the pair products span the entire algebra. -/\ndef KMVQ38TightHopf.IsPerfect (K A : Type) [Field K] [NonUnitalNonAssocRing A]\n    [Module K A] : Prop :=\n  Submodule.span K (Set.range fun pair : A × A => pair.1 * pair.2) = ⊤\n\n/-- Question 38, first sentence, on the affirmative existence interpretation in Type 0. -/\ndef wishpool_target_prop : Prop :=\n  ∀ (K A : Type) [Field K] [NonUnitalNonAssocRing A] [Module K A]\n    [IsScalarTower K A A] [SMulCommClass K A A]\n    (n : ℕ) (b : Module.Basis (Fin n) K A),\n    (∀ i j, i ≠ j → b i * b j = 0 ∧ b j * b i = 0) →\n    KMVQ38TightHopf.IsPerfect K A → KMVQ38TightHopf.AdmitsFaithfulRepresentation K A →\n    ∃ (H : Type) (_ : CommRing H) (_ : HopfAlgebra K H)\n      (_ : KMVQ38TightHopf.RepresentsAut K A H)\n      (p : Fin 4 → K) (T : Type) (_ : NonUnitalCommRing T) (_ : Module K T)\n      (_ : IsScalarTower K T T) (_ : SMulCommClass K T T)\n      (s : KMVQ38TightHopf.Involution K T) (ρ : A →ₗ[K] T),\n      KMVQ38TightHopf.IsTight p s ρ ∧ Function.Injective ρ ∧\n        ∃ f : T →ₙₐ[K] H, Function.Bijective f\n",
+    "state": "preparing",
+    "target_digest": "d8f8f9367ac7cef521288df51cbd3c5cfb8c644800629d008153436304bfe11a"
+  },
+  "target_id": "proposition"
+}

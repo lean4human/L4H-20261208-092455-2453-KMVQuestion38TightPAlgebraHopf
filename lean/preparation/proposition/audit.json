@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Characteristic is unrestricted. Indexing by Fin n also permits the zero algebra.",
+      "clause": "finite-perfect-evolution-algebra",
+      "conclusion": "These domain conditions govern the implication asking for the tight and Hopf structures.",
+      "definitions": "The module and scalar compatibility classes give bilinearity. The ordered mixed products vanish in the natural basis, which also implies commutativity by expansion in that basis. IsPerfect equates the span of pairwise products with the whole algebra.",
+      "dependencies": "The target uses Mathlib ring, module, basis and span definitions.",
+      "hypotheses": "A natural basis and perfectness are imposed on the same algebra.",
+      "nonvacuity": "The five coordinate idempotents in F₂⁵ have zero mixed products and their squares span the algebra.",
+      "quantifiers": "The target ranges over a field, a scalar algebra and a basis indexed by Fin n for every natural number n.",
+      "scope_and_credit": "Survey §1.1 defines these notions over a field, and Question 38 explicitly assumes perfectness.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero coefficients and the identity involution are allowed. The mixed ordered terms may have different coefficients.",
+      "clause": "ordered-faithful-representation",
+      "conclusion": "A witness for these conditions triggers the existence claim, whose coefficient choice is independently bound.",
+      "definitions": "NonUnitalCommRing with the scalar compatibility axioms models a possibly nonunital associative commutative scalar algebra. The involution is a multiplicative linear map whose square is the identity.",
+      "dependencies": "The product and the law are explicit in pProduct and RepresentsProduct.",
+      "hypotheses": "The ordered coefficients are independent and the representation map is required to be injective.",
+      "nonvacuity": "The identity map with identity involution and (1,0,0,0) faithfully represents F₂⁵.",
+      "quantifiers": "The premise takes one quadruple, one target algebra, one involution and one injective linear map. The law holds on every ordered pair.",
+      "scope_and_credit": "Reference [8] §4 defines the four ordered terms for finite-dimensional evolution algebras.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Tight and test representations allow nonunital algebras and morphisms. The chosen coefficient tuple is fixed throughout the universal property.",
+      "clause": "faithful-tight-universal-algebra",
+      "conclusion": "The distinguished tight representation is injective.",
+      "definitions": "IsTight requires the representation law and the unique linear multiplicative factor map commuting with the two involutions and intertwining the maps from A.",
+      "dependencies": "Mathlib NonUnitalAlgHom packages linear multiplicative maps. Existence and uniqueness are expressed by ∃!.",
+      "hypotheses": "Test representations in the universal property can have arbitrary kernels.",
+      "nonvacuity": "The tight property determines the equivariant map built by pairing any character with its composite with the involution.",
+      "quantifiers": "The conclusion selects a quadruple and an associative commutative scalar algebra with an involution and a linear representation. Tightness ranges over every test target and representation for that quadruple.",
+      "scope_and_credit": "Reference [8] Definitions 3.1–3.2 and the intervening paragraph give the two ordered mixed relations, tight universality and faithfulness.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Scalar algebras are allowed to have nilpotents, so the functor sees all scalar extensions within Type 0.",
+      "clause": "full-automorphism-functor",
+      "conclusion": "The two group-valued functors identify naturally. The bijection carrying multiplication also carries the group unit and inverse.",
+      "definitions": "The right side consists of all bijective R-linear multiplication-preserving maps of R ⊗[K] A. The left side consists of unital algebra maps H →ₐ[K] R.",
+      "dependencies": "Mathlib HopfAlgebra, WithConv, NonUnitalAlgHom and TensorProduct give the point operations and scalar extension.",
+      "hypotheses": "The comparison respects convolution and composition. Naturality uses the commuting square for f ⊗ id for each scalar algebra map f.",
+      "nonvacuity": "At R=F₂ the 120 distinct coordinate permutations of the witness give distinct points of any representing H.",
+      "quantifiers": "There is a commutative Hopf algebra H and, for every commutative unital scalar algebra R, a bijection on its R-points.",
+      "scope_and_credit": "Survey §1.1 distinguishes the group scheme from its K-points, and reference [8] §2 specifies the functor and its action on scalar algebra morphisms.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The source's comparison as algebras is explicit in reference [8], Theorem 3.14.",
+      "clause": "underlying-scalar-algebra-isomorphism",
+      "conclusion": "The comparison identifies the underlying scalar algebras.",
+      "definitions": "The inverse of a bijective algebra map is linear and multiplicative. Pulling back the unit of H equips T with the corresponding unit.",
+      "dependencies": "The local frozen-target proof calls the TrureTuring result from the fixed upstream revision.",
+      "hypotheses": "Both structures must meet their respective universal properties, for the scalar algebra and automorphism functor defined in the target.",
+      "nonvacuity": "Pullback along the bijection injects the 120 distinct H-points into the at most 106 tight characters over F₂.",
+      "quantifiers": "For the same T and H as in the preceding conjuncts, a single linear multiplicative bijection is required.",
+      "scope_and_credit": "Reference [8] Proposition 3.8 and Theorems 3.9 and 3.14 give specific two-dimensional examples. Proposition 4.5 assumes the identification and derives consequences.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "20634876cb3cccbb1f1335aed46ec24ec0f569dcce0c6895d47377e01f33657c",
+  "repository": "lean4human/L4H-20261208-092455-2453-KMVQuestion38TightPAlgebraHopf",
+  "reviewer_operation": "site-review-zVFCfOtCwPCp4E7yJ5QmijFVClVmFZBWNqxkVZN9tvo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Survey arXiv:2610.22248v1, §2.2.5, p. 25, poses the first interrogative of Question 38 and refers to the two-dimensional literature. Section 1.1 fixes the evolution-algebra and perfectness definitions, the finite-dimensional convention and the group scheme notation. Reference [8] supplies the four ordered terms, the exact tight mapping property, the comparison as scalar algebras and the full automorphism functor. The frozen manuscript makes explicit the existential reading conditional on an ordinary faithful representation. The bilingual text and Lean encode that reading with an independently bound coefficient choice in the conclusion, an injective tight representation and a natural group-valued comparison to the Hopf points. The second interrogative concerns K-points and a different proposition. The independent Lean run verifies the entire frozen negation from the pinned theorem, with the two-element coordinate algebra giving the counterexample for every coefficient choice.",
+  "source_digest": "ea35473adecec2ae018f5f0df63c7d8f58cd7e607827482b53cdca83605aab81",
+  "target_id": "proposition"
+}
